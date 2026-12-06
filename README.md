@@ -1,33 +1,34 @@
-# Opa, eu sou o João Pedro! 👋
+# E aí! Eu sou o João Pedro 👋
 
-Sou estudante de **Tecnologia em Inteligência e Análise de Dados no SENAI** e estou construindo meu caminho na área de tecnologia.
+🎓 Estudante de **Tecnologia em Inteligência e Análise de Dados** no SENAI.
 
-Tenho curtido principalmente a parte de entender os dados, organizar as informações e transformar isso em algo que ajude a enxergar melhor um problema. Por isso, meus estudos estão mais voltados para **Análise de Dados e Business Intelligence**, sem deixar de explorar programação e desenvolvimento.
+Atualmente, tenho focado meus estudos em análise de dados, programação e Business Intelligence. Gosto de aprender colocando a mão na massa e transformar o que vejo em aula em projetos práticos.
 
-## No meu kit de ferramentas 🧰
+## 💻 Tecnologias que uso
 
-- **Análise de dados:** Python, SQL e MySQL
-- **Visualização:** Power BI e Excel
-- **Desenvolvimento:** HTML, CSS e JavaScript
-- **Também estou explorando:** Databricks e fundamentos de Cloud Computing
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
-Ainda estou aprendendo bastante coisa, então este GitHub funciona como um registro dessa evolução: tem atividade de curso, projeto em grupo e experiências que vou colocando em prática.
+Também trabalho/estudo com **Power BI, Excel, MySQL e Databricks**.
 
-## Alguns projetos
+## 🔗 Onde me encontrar
 
-- **[Catálogo de Filmes](https://github.com/jpsantos8/projeto-catalogo-filme)**  
-  Um projeto em Python para praticar orientação a objetos e organização do código em módulos.
+<p>
+  <a href="https://jpsantos8.github.io/portfolio-jp/">
+    <img src="https://img.shields.io/badge/Meu%20portf%C3%B3lio- visitar-222222?style=for-the-badge&logo=github&logoColor=white" alt="Meu portfólio" />
+  </a>
+  <a href="https://www.linkedin.com/in/joaopedrostos/">
+    <img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:joaopedrocsantos9@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+</p>
 
-- **[Projeto Integrador | Databricks](https://github.com/gziinx/PII2_databricks)**  
-  Projeto acadêmico de análise de dados, trabalhando com as etapas Bronze, Silver e Gold da arquitetura medalhão.
-
-- **[Meu portfólio](https://jpsantos8.github.io/portfolio-jp/)**  
-  Um espaço para reunir e apresentar alguns dos trabalhos que desenvolvi.
-
-## Por aqui 👨‍💻
-
-Se quiser acompanhar meus estudos e projetos, fique à vontade para explorar os repositórios logo abaixo. Vou atualizando conforme novos trabalhos forem saindo.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-meu%20perfil-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopedrostos/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-acessar-24292e?style=flat&logo=github&logoColor=white)](https://jpsantos8.github.io/portfolio-jp/)
-[![E-mail](https://img.shields.io/badge/E--mail-falar%20comigo-555555?style=flat&logo=gmail&logoColor=white)](mailto:joaopedrocsantos9@gmail.com)
+---
+<p align="center"><i>Um projeto de cada vez, sempre aprendendo algo novo.</i></p>
