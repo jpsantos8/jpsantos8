@@ -1,4 +1,4 @@
-# Olá! Eu sou João Pedro Santos 👋
+# Olá! Eu sou João Pedro
 
 🎓 Estudante de **Tecnologia em Inteligência e Análise de Dados** no SENAI.
 
