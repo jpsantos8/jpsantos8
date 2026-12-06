@@ -1,42 +1,33 @@
-# Olá! Eu sou João Pedro
+# Opa, eu sou o João Pedro! 👋
 
-🎓 Estudante de **Tecnologia em Inteligência e Análise de Dados** no SENAI.
+Sou estudante de **Tecnologia em Inteligência e Análise de Dados no SENAI** e estou construindo meu caminho na área de tecnologia.
 
-Tenho interesse em transformar dados em informações úteis para apoiar decisões e resolver problemas. Venho desenvolvendo minhas habilidades em **Análise de Dados, Business Intelligence e programação**, unindo os estudos a projetos práticos.
+Tenho curtido principalmente a parte de entender os dados, organizar as informações e transformar isso em algo que ajude a enxergar melhor um problema. Por isso, meus estudos estão mais voltados para **Análise de Dados e Business Intelligence**, sem deixar de explorar programação e desenvolvimento.
 
-## 🚀 Tecnologias e ferramentas
+## No meu kit de ferramentas 🧰
 
-- **Dados & BI:** Python, SQL, MySQL, Power BI e Excel
+- **Análise de dados:** Python, SQL e MySQL
+- **Visualização:** Power BI e Excel
 - **Desenvolvimento:** HTML, CSS e JavaScript
-- **Outras ferramentas:** Databricks, Git e GitHub
-- **Conhecimentos complementares:** fundamentos de Cloud Computing
+- **Também estou explorando:** Databricks e fundamentos de Cloud Computing
 
-## 📌 Projetos em destaque
+Ainda estou aprendendo bastante coisa, então este GitHub funciona como um registro dessa evolução: tem atividade de curso, projeto em grupo e experiências que vou colocando em prática.
 
-- **[Portfólio](https://jpsantos8.github.io/portfolio-jp/)**  
-  Reúne projetos acadêmicos e práticos desenvolvidos durante minha jornada em tecnologia.
+## Alguns projetos
 
 - **[Catálogo de Filmes](https://github.com/jpsantos8/projeto-catalogo-filme)**  
-  Projeto em Python com programação orientada a objetos e organização modular.
+  Um projeto em Python para praticar orientação a objetos e organização do código em módulos.
 
-- **[Projeto Integrador com Databricks](https://github.com/gziinx/PII2_databricks)**  
-  Projeto acadêmico de análise de dados com arquitetura medalhão (Bronze, Silver e Gold).
+- **[Projeto Integrador | Databricks](https://github.com/gziinx/PII2_databricks)**  
+  Projeto acadêmico de análise de dados, trabalhando com as etapas Bronze, Silver e Gold da arquitetura medalhão.
 
-## 📊 GitHub
+- **[Meu portfólio](https://jpsantos8.github.io/portfolio-jp/)**  
+  Um espaço para reunir e apresentar alguns dos trabalhos que desenvolvi.
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=jpsantos8&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpsantos8&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas" />
-</p>
+## Por aqui 👨‍💻
 
-## 🤝 Vamos nos conectar?
+Se quiser acompanhar meus estudos e projetos, fique à vontade para explorar os repositórios logo abaixo. Vou atualizando conforme novos trabalhos forem saindo.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/joaopedrostos/)
-- 🌐 [Portfólio](https://jpsantos8.github.io/portfolio-jp/)
-- 📧 [E-mail](mailto:joaopedrocsantos9@gmail.com)
-
----
-
-<p align="center">
-  <i>Aprendendo, construindo e evoluindo um projeto de cada vez.</i>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-meu%20perfil-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopedrostos/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-acessar-24292e?style=flat&logo=github&logoColor=white)](https://jpsantos8.github.io/portfolio-jp/)
+[![E-mail](https://img.shields.io/badge/E--mail-falar%20comigo-555555?style=flat&logo=gmail&logoColor=white)](mailto:joaopedrocsantos9@gmail.com)
